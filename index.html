@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <title>Exploded Cinema Prime Lens — WebXR</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <div id="ui">
+      <div class="control-row">
+        <label for="explodeSlider">Explode</label>
+        <input id="explodeSlider" type="range" min="0" max="1" step="0.01" value="0" />
+      </div>
+      <div class="button-row">
+        <button id="toggleFocusBtn" type="button">Rotate Focus Ring</button>
+        <button id="resetViewBtn" type="button">Reset</button>
+      </div>
+    </div>
+<div id="labels-container"></div>
+    <script type="module" src="./src/main.js"></script>
+    
+  </body>
+</html>
